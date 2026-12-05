@@ -1,0 +1,13 @@
+..\output\led.o: ..\HARDWARE\LED\led.c
+..\output\led.o: ..\USER\CONFIG.H
+..\output\led.o: ..\SYSTEM\sys\sys.h
+..\output\led.o: ..\SYSTEM\sys\stm32f10x_map.h
+..\output\led.o: ..\SYSTEM\sys\stm32f10x_conf.h
+..\output\led.o: ..\SYSTEM\sys\stm32f10x_type.h
+..\output\led.o: ..\SYSTEM\sys\cortexm3_macro.h
+..\output\led.o: ..\SYSTEM\sys\stm32f10x_nvic.h
+..\output\led.o: ..\SYSTEM\usart\usart.h
+..\output\led.o: C:\mdk\ARM\ARMCC\bin\..\include\string.h
+..\output\led.o: C:\mdk\ARM\ARMCC\bin\..\include\stdio.h
+..\output\led.o: ..\SYSTEM\delay\delay.h
+..\output\led.o: ..\HARDWARE\LED\led.h

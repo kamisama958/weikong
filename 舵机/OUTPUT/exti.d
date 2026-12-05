@@ -1,0 +1,16 @@
+..\output\exti.o: ..\HARDWARE\EXTI\exti.c
+..\output\exti.o: ..\USER\CONFIG.h
+..\output\exti.o: ..\SYSTEM\sys\sys.h
+..\output\exti.o: C:\Keil_v5\ARM\Inc\ST\STM32F10x\stm32f10x.h
+..\output\exti.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.1.1\CMSIS\Include\core_cm3.h
+..\output\exti.o: C:\Keil_v5\ARM\ARMCC\bin\..\include\stdint.h
+..\output\exti.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.1.1\CMSIS\Include\core_cmInstr.h
+..\output\exti.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.1.1\CMSIS\Include\core_cmFunc.h
+..\output\exti.o: C:\Keil_v5\ARM\Inc\ST\STM32F10x\system_stm32f10x.h
+..\output\exti.o: ..\SYSTEM\usart\usart.h
+..\output\exti.o: C:\Keil_v5\ARM\ARMCC\bin\..\include\stdio.h
+..\output\exti.o: ..\SYSTEM\delay\delay.h
+..\output\exti.o: ..\HARDWARE\PWM\pwm.h
+..\output\exti.o: ..\HARDWARE\LCD\12864.h
+..\output\exti.o: ..\HARDWARE\EXTI\exti.h
+..\output\exti.o: ..\HARDWARE\TIMER\timer.h

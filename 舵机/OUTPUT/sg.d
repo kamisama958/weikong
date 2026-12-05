@@ -1,0 +1,13 @@
+..\output\sg.o: ..\HARDWARE\SG\sg.c
+..\output\sg.o: ..\USER\CONFIG.H
+..\output\sg.o: ..\SYSTEM\sys\sys.h
+..\output\sg.o: C:\Keil_v5\ARM\Inc\ST\STM32F10x\stm32f10x.h
+..\output\sg.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.1.1\CMSIS\Include\core_cm3.h
+..\output\sg.o: C:\Keil_v5\ARM\ARMCC\bin\..\include\stdint.h
+..\output\sg.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.1.1\CMSIS\Include\core_cmInstr.h
+..\output\sg.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\4.1.1\CMSIS\Include\core_cmFunc.h
+..\output\sg.o: C:\Keil_v5\ARM\Inc\ST\STM32F10x\system_stm32f10x.h
+..\output\sg.o: ..\SYSTEM\usart\usart.h
+..\output\sg.o: C:\Keil_v5\ARM\ARMCC\bin\..\include\stdio.h
+..\output\sg.o: ..\SYSTEM\delay\delay.h
+..\output\sg.o: ..\HARDWARE\SG\sg.h
