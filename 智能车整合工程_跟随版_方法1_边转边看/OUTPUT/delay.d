@@ -1,0 +1,11 @@
+..\output\delay.o: ..\SYSTEM\delay\delay.c
+..\output\delay.o: ..\SYSTEM\delay\delay.h
+..\output\delay.o: ..\SYSTEM\sys\sys.h
+..\output\delay.o: E:\keil.2020\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h
+..\output\delay.o: .\RTE\_Target_1\RTE_Components.h
+..\output\delay.o: E:\keil.2020\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm3.h
+..\output\delay.o: E:\keil.2020\ARM\ARMCC\Bin\..\include\stdint.h
+..\output\delay.o: E:\keil.2020\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
+..\output\delay.o: E:\keil.2020\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
+..\output\delay.o: E:\keil.2020\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
+..\output\delay.o: E:\keil.2020\Keil\STM32F1xx_DFP\2.4.1\Device\Include\system_stm32f10x.h
